@@ -1,0 +1,59 @@
+services:
+  app:
+    build:
+      context: .
+    depends_on:
+      db:
+        condition: service_healthy
+    ports:
+      - "${DOCKER_BIND_ADDRESS:-127.0.0.1}:${DOCKER_PORT:-8080}:80"
+    environment:
+      APP_NAME: "${DOCKER_APP_NAME:-Portfolio}"
+      APP_KEY: "${APP_KEY:-}"
+      APP_URL: "${DOCKER_APP_URL:-http://localhost:${DOCKER_PORT:-8080}}"
+      DB_CONNECTION: mysql
+      DB_HOST: db
+      DB_PORT: "3306"
+      DB_DATABASE: "${DOCKER_DB_DATABASE:-portfolio}"
+      DB_USERNAME: "${DOCKER_DB_USERNAME:-portfolio}"
+      DB_PASSWORD: "${DOCKER_DB_PASSWORD:?DOCKER_DB_PASSWORD must be set in .env}"
+      PORTFOLIO_ADMIN_EMAIL: "${PORTFOLIO_ADMIN_EMAIL:-azimjonovm444@gmail.com}"
+      MAIL_MAILER: "${MAIL_MAILER:-log}"
+      MAIL_HOST: "${MAIL_HOST:-127.0.0.1}"
+      MAIL_PORT: "${MAIL_PORT:-2525}"
+      MAIL_SCHEME: "${MAIL_SCHEME:-null}"
+      MAIL_USERNAME: "${MAIL_USERNAME:-null}"
+      MAIL_PASSWORD: "${MAIL_PASSWORD:-null}"
+      MAIL_FROM_ADDRESS: "${MAIL_FROM_ADDRESS:-hello@example.com}"
+    volumes:
+      - portfolio_data:/var/lib/portfolio
+      - portfolio_uploads:/var/www/html/storage/app
+    healthcheck:
+      test: ["CMD", "php", "-r", "exit(@file_get_contents('http://127.0.0.1/up') === false ? 1 : 0);"]
+      interval: 20s
+      timeout: 5s
+      start_period: 15s
+      retries: 3
+    restart: unless-stopped
+
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: "${DOCKER_DB_DATABASE:-portfolio}"
+      MYSQL_USER: "${DOCKER_DB_USERNAME:-portfolio}"
+      MYSQL_PASSWORD: "${DOCKER_DB_PASSWORD:?DOCKER_DB_PASSWORD must be set in .env}"
+      MYSQL_ROOT_PASSWORD: "${DOCKER_DB_ROOT_PASSWORD:?DOCKER_DB_ROOT_PASSWORD must be set in .env}"
+    volumes:
+      - portfolio_mysql:/var/lib/mysql
+    healthcheck:
+      test: ["CMD-SHELL", 'MYSQL_PWD="$$MYSQL_PASSWORD" mysql --protocol=TCP -h 127.0.0.1 -u "$$MYSQL_USER" -D "$$MYSQL_DATABASE" -e "SELECT 1" >/dev/null']
+      interval: 5s
+      timeout: 5s
+      start_period: 20s
+      retries: 15
+    restart: unless-stopped
+
+volumes:
+  portfolio_mysql:
+  portfolio_data:
+  portfolio_uploads:

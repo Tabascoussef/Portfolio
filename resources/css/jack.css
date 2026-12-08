@@ -1,0 +1,168 @@
+html:has(.jack-page) {
+    scroll-behavior: smooth;
+}
+
+html:has(.jack-page),
+body:has(.jack-page),
+#app:has(.jack-page),
+#root:has(.jack-page) {
+    background: #0c0c0c;
+}
+
+.jack-page {
+    background: #0c0c0c;
+    color: #d7e2ea;
+    font-family: Kanit, sans-serif;
+}
+
+.jack-page .hero-heading {
+    background: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.jack-contact {
+    background: linear-gradient(123deg, #18011f 7%, #b600a8 37%, #7621b0 72%, #be4c00 100%);
+    box-shadow:
+        0 4px 4px #b501a740,
+        inset 4px 4px 12px #7721b1;
+    outline: 2px solid white;
+    outline-offset: -3px;
+}
+
+.jack-contact:focus-visible {
+    outline-offset: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html:has(.jack-page) {
+        scroll-behavior: auto;
+    }
+}
+
+.jack-page [data-scroll-fade]:focus-within {
+    opacity: 1 !important;
+    transform: none !important;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .jack-page[data-scroll-effects]
+        [data-scroll-reveal]:not([data-scroll-revealed], :focus-within) {
+        opacity: 0;
+    }
+
+    .jack-page [data-scroll-revealed] {
+        animation: jack-rebuild 720ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+        animation-delay: var(--jack-reveal-delay, 0ms);
+    }
+
+    .jack-page [data-scroll-revealed]:is(article, li, dl > div):nth-child(2n) {
+        --jack-reveal-delay: 85ms;
+    }
+
+    .jack-page [data-scroll-revealed]:is(article, li):not(#skills *) {
+        --jack-reveal-distance: clamp(28px, 8vw, 104px);
+        animation-duration: 900ms;
+    }
+
+    .jack-page [data-scroll-revealed]:is(article, li):not(#skills *):nth-child(odd) {
+        --jack-reveal-x: calc(-1 * var(--jack-reveal-distance));
+    }
+
+    .jack-page [data-scroll-revealed]:is(article, li):not(#skills *):nth-child(even) {
+        --jack-reveal-x: var(--jack-reveal-distance);
+    }
+
+    .jack-page [data-scroll-reveal="heading"][data-scroll-revealed] {
+        animation: jack-heading-rebuild 850ms cubic-bezier(0.22, 1, 0.36, 1) backwards;
+    }
+
+    .jack-page [data-scroll-reveal="text"][data-scroll-revealed] {
+        animation-delay: 100ms;
+    }
+
+    .jack-page [data-scroll-revealed]:focus-within {
+        animation: none;
+    }
+}
+
+@keyframes jack-rebuild {
+    from {
+        opacity: 0;
+        clip-path: inset(18% 24% round 12px);
+        translate: var(--jack-reveal-x, 0px) 28px;
+    }
+
+    55% {
+        opacity: 0.9;
+        clip-path: inset(0 -0.2em);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(-0.3em);
+        translate: 0;
+    }
+}
+
+@keyframes jack-heading-rebuild {
+    from {
+        opacity: 0;
+        clip-path: inset(45% 38%);
+        scale: 0.92;
+        translate: 0 0.3em;
+    }
+
+    62% {
+        opacity: 0.9;
+        clip-path: inset(0 -0.2em);
+    }
+
+    to {
+        opacity: 1;
+        clip-path: inset(-0.2em);
+        scale: 1;
+        translate: 0;
+    }
+}
+
+.jack-tech-logo {
+    left: calc(var(--logo-x) + var(--logo-offset-x, 0px));
+    top: calc(var(--logo-y) + var(--logo-offset-y, 0px));
+    transform: translate(
+            calc(-50% + var(--hero-pointer-x, 0px) * var(--logo-depth)),
+            calc(-50% + var(--hero-pointer-y, 0px) * var(--logo-depth))
+        )
+        rotate(calc(var(--logo-angle) + var(--logo-angle-jitter, 0deg)));
+}
+
+.jack-tech-logo img {
+    opacity: 0.55;
+    filter: drop-shadow(0 0 5px var(--logo-glow));
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .jack-tech-logo {
+        transition: transform 280ms ease-out;
+    }
+
+    .jack-tech-logo img {
+        animation: jack-logo-glow var(--logo-pulse-duration, 1.2s) ease-in-out
+            var(--logo-pulse-delay, 0s) infinite;
+    }
+}
+
+@keyframes jack-logo-glow {
+    0%,
+    100% {
+        opacity: 0.2;
+        scale: 0.93;
+        filter: drop-shadow(0 0 2px var(--logo-glow));
+    }
+
+    26% {
+        opacity: 0.95;
+        scale: 1.08;
+        filter: drop-shadow(0 0 14px var(--logo-glow));
+    }
+}

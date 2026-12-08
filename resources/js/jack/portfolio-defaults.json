@@ -1,0 +1,1626 @@
+{
+  "profile": {
+    "label": "Profil va bog‘lanish",
+    "fields": {
+      "intro": {
+        "label": "Qisqa tanishtiruv",
+        "type": "textarea",
+        "required": true
+      },
+      "introEn": {
+        "label": "Qisqa tanishtiruv (English)",
+        "type": "textarea",
+        "required": false
+      },
+      "about": {
+        "label": "Men haqimda",
+        "type": "textarea",
+        "required": true
+      },
+      "aboutEn": {
+        "label": "Men haqimda (English)",
+        "type": "textarea",
+        "required": false
+      },
+      "portrait": {
+        "label": "Portret manzili",
+        "type": "image",
+        "required": true
+      },
+      "github": {
+        "label": "GitHub manzili",
+        "type": "url",
+        "required": true
+      },
+      "email": {
+        "label": "Aloqa emaili",
+        "type": "email",
+        "required": true
+      }
+    },
+    "rows": [
+      {
+        "id": "profile",
+        "about": "Men Muhammadyusuf Azimjonov, Andijondan dasturchiman. Qo‘qon universitetining Andijon filialida Computer Engineering yo‘nalishida o‘qiyman. Universitet boshqaruv tizimlari, biznes ilovalari va avtomatlashtirish vositalarini ishlab chiqaman. AI hackathondagi jamoaviy g‘alaba va Malayziyadagi akademik dastur tajribasidan so‘ng, hozir HuquqAI prototipi, mahalliy til modellari, RAG va SoftGroup Development tashabbusi ustida ishlayapman.",
+        "aboutEn": "I'm Muhammadyusuf Azimjonov, a developer from Andijan, Uzbekistan. I study Computer Engineering at Kokand University’s Andijan branch and build university management systems, business applications and automation tools. After winning an AI hackathon with my team and joining an academic program in Malaysia, I’m working on the HuquqAI prototype, local language models, RAG and my SoftGroup Development initiative.",
+        "intro": "Universitet va biznes uchun dasturiy tizimlar yarataman, sun’iy intellekt yordamida hujjatlar va ma’lumotlar bilan ishlashni avtomatlashtirishni o‘rganyapman.",
+        "introEn": "I build software for universities and businesses, and I’m learning to automate document and data workflows with AI.",
+        "portrait": "/media/jack/dev-3d.png",
+        "github": "https://github.com/yusuf-dev",
+        "email": "azimjonovm444@gmail.com"
+      }
+    ],
+    "maxRows": 1
+  },
+  "copy": {
+    "label": "Sahifa yozuvlari",
+    "fields": {
+      "value": {
+        "label": "Yozuv",
+        "type": "textarea",
+        "required": true
+      },
+      "valueEn": {
+        "label": "Yozuv (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "Men haqimda",
+        "value": "Men haqimda",
+        "valueEn": "About me"
+      },
+      {
+        "id": "Yutuqlar",
+        "value": "Yutuqlar",
+        "valueEn": "Achievements"
+      },
+      {
+        "id": "Loyihalar",
+        "value": "Loyihalar",
+        "valueEn": "Projects"
+      },
+      {
+        "id": "Tajriba",
+        "value": "Tajriba",
+        "valueEn": "Experience"
+      },
+      {
+        "id": "Bog‘lanish",
+        "value": "Bog‘lanish",
+        "valueEn": "Contact"
+      },
+      {
+        "id": "Universitet va boshqaruv tizimlari",
+        "value": "Universitet va boshqaruv tizimlari",
+        "valueEn": "University and management systems"
+      },
+      {
+        "id": "Sun’iy intellekt va avtomatlashtirish",
+        "value": "Sun’iy intellekt va avtomatlashtirish",
+        "valueEn": "Artificial intelligence and automation"
+      },
+      {
+        "id": "Biznes loyihalari",
+        "value": "Biznes loyihalari",
+        "valueEn": "Business projects"
+      },
+      {
+        "id": "Ilmiy nashrlar va interfeyslar",
+        "value": "Ilmiy nashrlar va interfeyslar",
+        "valueEn": "Scientific publishing and interfaces"
+      },
+      {
+        "id": "Yusuf Dev 3D portreti",
+        "value": "Yusuf Dev 3D portreti",
+        "valueEn": "3D portrait of Yusuf Dev"
+      },
+      {
+        "id": "Portfolio navigatsiyasi",
+        "value": "Portfolio navigatsiyasi",
+        "valueEn": "Portfolio navigation"
+      },
+      {
+        "id": "Til tanlash",
+        "value": "Til tanlash",
+        "valueEn": "Language"
+      },
+      {
+        "id": "Salom, men Yusuf",
+        "value": "Salom, men Yusuf",
+        "valueEn": "Hi, I’m Yusuf"
+      },
+      {
+        "id": "Muhammadyusuf Azimjonov · Full-stack dasturchi va AI muhandisligi tadqiqotchisi",
+        "value": "Muhammadyusuf Azimjonov · Full-stack dasturchi va AI muhandisligi tadqiqotchisi",
+        "valueEn": "Muhammadyusuf Azimjonov · Full-stack developer and AI engineering researcher"
+      },
+      {
+        "id": "Galereya",
+        "value": "Galereya",
+        "valueEn": "Gallery"
+      },
+      {
+        "id": "Ko‘nikmalar",
+        "value": "Ko‘nikmalar",
+        "valueEn": "Skills"
+      },
+      {
+        "id": "Ko‘nikma yo‘nalishlari",
+        "value": "Ko‘nikma yo‘nalishlari",
+        "valueEn": "Skill categories"
+      },
+      {
+        "id": "Texnologiyalar",
+        "value": "Texnologiyalar",
+        "valueEn": "Technologies"
+      },
+      {
+        "id": "Tanlangan loyihalar",
+        "value": "Tanlangan loyihalar",
+        "valueEn": "Featured projects"
+      },
+      {
+        "id": "Barcha loyihalar",
+        "value": "Barcha loyihalar",
+        "valueEn": "All projects"
+      },
+      {
+        "id": "Loyiha g‘oyangiz bormi yoki hamkorlik qilmoqchimisiz? Quyidagi forma orqali xabar qoldiring yoki bevosita bog‘laning.",
+        "value": "Loyiha g‘oyangiz bormi yoki hamkorlik qilmoqchimisiz? Quyidagi forma orqali xabar qoldiring yoki bevosita bog‘laning.",
+        "valueEn": "Have a project in mind or want to collaborate? Send me a message using the form below or get in touch directly."
+      },
+      {
+        "id": "Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog‘lanaman.",
+        "value": "Xabaringiz muvaffaqiyatli yuborildi! Tez orada siz bilan bog‘lanaman.",
+        "valueEn": "Your message was sent. I’ll get back to you soon."
+      },
+      {
+        "id": "Ismingiz",
+        "value": "Ismingiz",
+        "valueEn": "Your name"
+      },
+      {
+        "id": "Ismingizni kiriting",
+        "value": "Ismingizni kiriting",
+        "valueEn": "Enter your name"
+      },
+      {
+        "id": "Email manzilingiz",
+        "value": "Email manzilingiz",
+        "valueEn": "Email address"
+      },
+      {
+        "id": "siz@example.com",
+        "value": "siz@example.com",
+        "valueEn": "you@example.com"
+      },
+      {
+        "id": "Mavzu (ixtiyoriy)",
+        "value": "Mavzu (ixtiyoriy)",
+        "valueEn": "Subject (optional)"
+      },
+      {
+        "id": "Masalan: Veb-ilova ishlab chiqish",
+        "value": "Masalan: Veb-ilova ishlab chiqish",
+        "valueEn": "For example: Web application development"
+      },
+      {
+        "id": "Xabaringiz",
+        "value": "Xabaringiz",
+        "valueEn": "Your message"
+      },
+      {
+        "id": "Loyihangiz yoki savolingiz haqida qisqacha yozing...",
+        "value": "Loyihangiz yoki savolingiz haqida qisqacha yozing...",
+        "valueEn": "Briefly describe your project or question…"
+      },
+      {
+        "id": "Yuborilmoqda...",
+        "value": "Yuborilmoqda...",
+        "valueEn": "Sending…"
+      },
+      {
+        "id": "Xabar yuborish",
+        "value": "Xabar yuborish",
+        "valueEn": "Send message"
+      },
+      {
+        "id": "© 2026 Yusuf Dev · Laravel & React bilan yaratilgan",
+        "value": "© 2026 Yusuf Dev · Laravel & React bilan yaratilgan",
+        "valueEn": "© 2026 Yusuf Dev · Built with Laravel and React"
+      },
+      {
+        "id": "Sahifa boshiga qaytish",
+        "value": "Sahifa boshiga qaytish",
+        "valueEn": "Back to top"
+      },
+      {
+        "id": "Muhammadyusuf Azimjonov — Full-stack dasturchi",
+        "value": "Muhammadyusuf Azimjonov — Full-stack dasturchi",
+        "valueEn": "Muhammadyusuf Azimjonov — Full-stack Developer"
+      },
+      {
+        "id": "Muhammadyusuf Azimjonovning dasturiy loyihalari, AI tadqiqotlari, hackathon yutuqlari va xalqaro akademik tajribasi.",
+        "value": "Muhammadyusuf Azimjonovning dasturiy loyihalari, AI tadqiqotlari, hackathon yutuqlari va xalqaro akademik tajribasi.",
+        "valueEn": "Muhammadyusuf Azimjonov’s software projects, AI research, hackathon achievements and international academic experience."
+      },
+      {
+        "id": "Loyiha yo‘nalishlari",
+        "value": "Loyiha yo‘nalishlari",
+        "valueEn": "Project categories"
+      },
+      {
+        "id": "AI tadqiqotlari",
+        "value": "AI tadqiqotlari",
+        "valueEn": "AI research"
+      },
+      {
+        "id": "Kasbiy yo‘lim",
+        "value": "Kasbiy yo‘lim",
+        "valueEn": "Career timeline"
+      },
+      {
+        "id": "Malayziya 2026",
+        "value": "Malayziya 2026",
+        "valueEn": "Malaysia 2026"
+      },
+      {
+        "id": "Universiti Malaysia Terengganu · Terengganu, Malaysia · Iyun 2026",
+        "value": "Universiti Malaysia Terengganu · Terengganu, Malaysia · Iyun 2026",
+        "valueEn": "Universiti Malaysia Terengganu · Terengganu, Malaysia · June 2026"
+      },
+      {
+        "id": "Student Research Day, akademik taqdimotlar, darsdagi muhokamalar va jamoaviy mashg‘ulotlarda qatnashdim. Dastur xalqaro hamkorlik, yangi akademik aloqalar va madaniy almashinuv uchun imkon berdi.",
+        "value": "Student Research Day, akademik taqdimotlar, darsdagi muhokamalar va jamoaviy mashg‘ulotlarda qatnashdim. Dastur xalqaro hamkorlik, yangi akademik aloqalar va madaniy almashinuv uchun imkon berdi.",
+        "valueEn": "I took part in Student Research Day, academic presentations, classroom discussions and group activities. The program offered opportunities for international collaboration, networking and cultural exchange."
+      },
+      {
+        "id": "Ta’lim",
+        "value": "Ta’lim",
+        "valueEn": "Education"
+      },
+      {
+        "id": "Bizneslar, startaplar va tashkilotlar uchun maxsus dasturiy yechimlar ishlab chiqishga qaratilgan IT tashabbusim. Asosiy yo‘nalishlarimiz raqamlashtirish, avtomatlashtirish va sun’iy intellekt.",
+        "value": "Bizneslar, startaplar va tashkilotlar uchun maxsus dasturiy yechimlar ishlab chiqishga qaratilgan IT tashabbusim. Asosiy yo‘nalishlarimiz raqamlashtirish, avtomatlashtirish va sun’iy intellekt.",
+        "valueEn": "My technology initiative builds custom software for businesses, startups and organizations, with a focus on digitization, automation and AI."
+      },
+      {
+        "id": "Muhandislik va ish uslubi",
+        "value": "Muhandislik va ish uslubi",
+        "valueEn": "Engineering and how I work"
+      },
+      {
+        "id": "Muhandislik laboratoriyasi",
+        "value": "Muhandislik laboratoriyasi",
+        "valueEn": "Engineering lab"
+      },
+      {
+        "id": "Ish uslubim",
+        "value": "Ish uslubim",
+        "valueEn": "How I work"
+      },
+      {
+        "id": "Maqsad va tamoyillar",
+        "value": "Maqsad va tamoyillar",
+        "valueEn": "Goals and principles"
+      },
+      {
+        "id": "Xalqaro darajada AI muhandisi bo‘lishni maqsad qilganman. Men uchun dasturiy tizimning qadri u kundalik ishda qaysi muammoni hal qilishi bilan o‘lchanadi. Grant arizalarini baholash va huquqiy hujjatlardan javob izlash loyihalarida shu tamoyilga tayanaman.",
+        "value": "Xalqaro darajada AI muhandisi bo‘lishni maqsad qilganman. Men uchun dasturiy tizimning qadri u kundalik ishda qaysi muammoni hal qilishi bilan o‘lchanadi. Grant arizalarini baholash va huquqiy hujjatlardan javob izlash loyihalarida shu tamoyilga tayanaman.",
+        "valueEn": "My goal is to work internationally as an AI engineer. I judge software by the everyday problems it solves. That principle guides my work on scholarship scoring and finding answers in legal documents."
+      },
+      {
+        "id": "SoftGroup Development",
+        "value": "SoftGroup Development",
+        "valueEn": "SoftGroup Development"
+      }
+    ],
+    "fixed": true
+  },
+  "projects": {
+    "label": "Loyihalar",
+    "fields": {
+      "group": {
+        "label": "Yo‘nalish",
+        "type": "group",
+        "required": true
+      },
+      "title": {
+        "label": "Loyiha nomi",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Loyiha nomi (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      },
+      "stack": {
+        "label": "Texnologiyalar (· bilan ajrating)",
+        "type": "textarea",
+        "required": false
+      },
+      "stackEn": {
+        "label": "Texnologiyalar (English)",
+        "type": "textarea",
+        "required": false
+      },
+      "featured": {
+        "label": "Tanlangan loyihalarda ko‘rsatish",
+        "type": "boolean",
+        "required": true
+      },
+      "featuredTitle": {
+        "label": "Tanlangan kartadagi nom (ixtiyoriy)",
+        "type": "text",
+        "required": false
+      },
+      "featuredOrder": {
+        "label": "Tanlangan kartaning tartibi",
+        "type": "order",
+        "required": true
+      },
+      "featuredTitleEn": {
+        "label": "Tanlangan kartadagi nom (English)",
+        "type": "text",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "university-1",
+        "group": "university",
+        "title": "KUAF University Management Platform",
+        "titleEn": "KUAF University Management Platform",
+        "description": "Fakultetlar, yo‘nalishlar, o‘qituvchilar, yangiliklar, tadbirlar, kurslar, grant arizalari va talabalar turar joyini boshqarish uchun ikki tilli platforma. Kirish huquqlari rollarga asoslangan.",
+        "descriptionEn": "Bilingual platform for managing faculties, programs, instructors, news, events, courses, grant applications and student housing. Permissions are role-based.",
+        "stack": "Laravel · MySQL · Jetstream · Spatie Permission · Blade",
+        "stackEn": "Laravel · MySQL · Jetstream · Spatie Permission · Blade",
+        "featured": true,
+        "featuredTitle": "KUAF Platform",
+        "featuredOrder": 4
+      },
+      {
+        "id": "university-2",
+        "group": "university",
+        "title": "GrantForm",
+        "titleEn": "GrantForm",
+        "description": "Universitet Iftixori granti uchun to‘rt bosqichli ariza, hujjatlar va registrator, admin hamda dekan tekshiruvi. GPA, davomat va til sertifikatlari bo‘yicha ball hisoblab, 100%, 75%, 50% va 25% grantlarni taqsimlaydi.",
+        "descriptionEn": "A four-step University Iftixori scholarship application with document collection and reviews by the registrar, administrator and dean. It uses GPA, attendance and language certificates to calculate scores and allocate 100%, 75%, 50% and 25% awards.",
+        "stack": "Laravel 12 · Vue.js · Inertia.js · PostgreSQL · Docker",
+        "stackEn": "Laravel 12 · Vue.js · Inertia.js · PostgreSQL · Docker",
+        "featured": true,
+        "featuredTitle": "GrantForm",
+        "featuredOrder": 2
+      },
+      {
+        "id": "university-3",
+        "group": "university",
+        "title": "Gentree",
+        "titleEn": "Gentree",
+        "description": "Rektor topshirig‘i asosida yaratilgan interaktiv oilaviy shajara. Ajdod va avlodlarni rekursiv bog‘lash, oilaviy hujjatlar hamda JShShIR bo‘yicha AJAX qidiruvi.",
+        "descriptionEn": "An interactive family tree developed at the rector’s request. It links ancestors and descendants recursively and supports family records and AJAX search by personal identification number.",
+        "stack": "Laravel · MySQL · JavaScript · Rekursiv algoritmlar",
+        "stackEn": "Laravel · MySQL · JavaScript · Recursive algorithms",
+        "featured": true,
+        "featuredTitle": "Gentree",
+        "featuredOrder": 3
+      },
+      {
+        "id": "university-4",
+        "group": "university",
+        "title": "Student Leaders Management System",
+        "titleEn": "Student Leaders Management System",
+        "description": "Sardorlar, dekanlar va administratorlar uchun talabalar, fanlar hamda elektron jurnallar boshqaruvi.",
+        "descriptionEn": "Student, subject and electronic gradebook management for student leaders, deans and administrators.",
+        "stack": "Laravel · SQL · Rollarga asoslangan kirish nazorati",
+        "stackEn": "Laravel · SQL · Role-based access control",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "university-5",
+        "group": "university",
+        "title": "KUAF Official Website",
+        "titleEn": "KUAF Official Website",
+        "description": "Universitet haqidagi ma’lumotlar, yangiliklar va akademik sahifalar uchun animatsiyali, ko‘p tilli rasmiy sayt.",
+        "descriptionEn": "The university’s official multilingual website with animated interfaces, news and academic pages.",
+        "stack": "Laravel · Bootstrap 5.3 · AOS · Swiper · GLightbox",
+        "stackEn": "Laravel · Bootstrap 5.3 · AOS · Swiper · GLightbox",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "university-6",
+        "group": "university",
+        "title": "Online Testing & Assessment Platform",
+        "titleEn": "Online Testing & Assessment Platform",
+        "description": "Test paketlari, ommaviy imtihonlar, vaqt nazorati, avtomatik baholash va natijalar boshqaruvi.",
+        "descriptionEn": "Test packages, public exams, timing, automatic scoring and results management.",
+        "stack": "Laravel 11 · Blade · Tailwind CSS · SQL",
+        "stackEn": "Laravel 11 · Blade · Tailwind CSS · SQL",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "university-7",
+        "group": "university",
+        "title": "Digital Voting Platform",
+        "titleEn": "Digital Voting Platform",
+        "description": "Dinamik ovoz berish interfeysi va jonli hisoblagichlarga ega moslashuvchan natijalar paneli.",
+        "descriptionEn": "A responsive voting interface and results dashboard with live counters.",
+        "stack": "HTML · Tailwind CSS · JavaScript",
+        "stackEn": "HTML · Tailwind CSS · JavaScript",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "university-8",
+        "group": "university",
+        "title": "Iste’dod Bozori",
+        "titleEn": "Iste’dod Bozori",
+        "description": "Iste’dodlarni aniqlash uchun landing sahifa, ariza boshqaruvi, forma validatsiyasi va IP bo‘yicha haftalik cheklov.",
+        "descriptionEn": "A landing page and application manager for finding new talent, with form validation and a weekly per-IP rate limit.",
+        "stack": "Laravel · PHP · SQL · JavaScript",
+        "stackEn": "Laravel · PHP · SQL · JavaScript",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "ai-1",
+        "group": "ai",
+        "title": "HuquqAI",
+        "titleEn": "HuquqAI",
+        "description": "O‘zbekiston Konstitutsiyasi va Fuqarolik kodeksi asosida savollarga javob beruvchi huquqiy yordamchi prototipi. Mahalliy LLM, hujjat qidiruvi, embedding va semantik qidiruv tajribalari. Hujjat generatsiyasi konsepsiya bosqichida.",
+        "descriptionEn": "A legal assistant prototype that answers questions about Uzbekistan’s Constitution and Civil Code. It explores local LLMs, document retrieval, embeddings and semantic search. Document generation is at the concept stage.",
+        "stack": "Python · Laravel · Ollama · Llama 3.2 · RAG · JSON",
+        "stackEn": "Python · Laravel · Ollama · Llama 3.2 · RAG · JSON",
+        "featured": true,
+        "featuredTitle": "HuquqAI",
+        "featuredOrder": 1
+      },
+      {
+        "id": "ai-2",
+        "group": "ai",
+        "title": "LogiWFlow",
+        "titleEn": "LogiWFlow",
+        "description": "Hackathon uchun loyiha. Funksiyalari, musobaqa bosqichi va natijasi tasdiqlanishi kerak.",
+        "descriptionEn": "A hackathon project. Its features, competition stage and result are pending confirmation.",
+        "stack": "",
+        "stackEn": "",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "ai-3",
+        "group": "ai",
+        "title": "President.uz High-Speed Data Scraper",
+        "titleEn": "President.uz High-Speed Data Scraper",
+        "description": "Rasmiy veb-saytdagi postlarni parallel so‘rovlar orqali yig‘uvchi CLI, navbatga asoslangan veb-versiya va bajariluvchi fayl. Qayd etilgan sinovda 100 post taxminan 2 soniyada yig‘ilgan.",
+        "descriptionEn": "A CLI, queue-backed web version and executable for collecting posts from the official website using parallel requests. One recorded test collected 100 posts in about two seconds.",
+        "stack": "Python · aiohttp · asyncio · PyInstaller · Laravel",
+        "stackEn": "Python · aiohttp · asyncio · PyInstaller · Laravel",
+        "featured": true,
+        "featuredTitle": "President.uz Scraper",
+        "featuredOrder": 6
+      },
+      {
+        "id": "ai-4",
+        "group": "ai",
+        "title": "AI Customs Broker Agent",
+        "titleEn": "AI Customs Broker Agent",
+        "description": "Bojxona brokerlari hujjatlarini qayta ishlash uchun yengil va oflayn ishlaydigan mahalliy AI agent konsepsiyasi.",
+        "descriptionEn": "A lightweight offline local AI agent concept for processing customs brokers’ documents.",
+        "stack": "Python · Mahalliy LLM · AI agentlar",
+        "stackEn": "Python · Local LLM · AI agents",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "business-1",
+        "group": "business",
+        "title": "Kamalak Investment Fund",
+        "titleEn": "Kamalak Investment Fund",
+        "description": "Investitsiya fondi uchun korporativ veb-sayt.",
+        "descriptionEn": "A corporate website for an investment fund.",
+        "stack": "PHP · Laravel · MySQL · Bootstrap",
+        "stackEn": "PHP · Laravel · MySQL · Bootstrap",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "business-2",
+        "group": "business",
+        "title": "Carpet Cleaning Service Platform",
+        "titleEn": "Carpet Cleaning Service Platform",
+        "description": "Gilam yuvish xizmatini band qilish, buyurtmalar, mijozlar va admin panelini boshqarish.",
+        "descriptionEn": "A platform for booking carpet cleaning and managing orders, customers and administration.",
+        "stack": "Laravel · MySQL · Blade · Bootstrap",
+        "stackEn": "Laravel · MySQL · Blade · Bootstrap",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "business-3",
+        "group": "business",
+        "title": "E-Commerce Platform",
+        "titleEn": "E-Commerce Platform",
+        "description": "Mahsulot katalogi, filtrlar, savat, buyurtma rasmiylashtirish va admin paneli.",
+        "descriptionEn": "A product catalog with filters, a cart, checkout and an admin panel.",
+        "stack": "Laravel · PHP · MySQL · JavaScript",
+        "stackEn": "Laravel · PHP · MySQL · JavaScript",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "business-4",
+        "group": "business",
+        "title": "Termomed",
+        "titleEn": "Termomed",
+        "description": "Laravel backend konfiguratsiyasi, fayl saqlash tizimi va server muhiti bilan ishlash.",
+        "descriptionEn": "Laravel backend configuration, file storage and server environment work.",
+        "stack": "Laravel 12 · PHP · Server konfiguratsiyasi",
+        "stackEn": "Laravel 12 · PHP · Server configuration",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "business-5",
+        "group": "business",
+        "title": "Restaurant Business Admin Dashboard",
+        "titleEn": "Restaurant Business Admin Dashboard",
+        "description": "Biznes sozlamalari, bepul yetkazish, statistika kartalari va email bildirishnomalari boshqaruvi.",
+        "descriptionEn": "Business settings, free delivery, statistics cards and email notification controls.",
+        "stack": "Laravel · Blade · JavaScript · CSS",
+        "stackEn": "Laravel · Blade · JavaScript · CSS",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "publications-1",
+        "group": "publications",
+        "title": "KUAF Scientific Journal",
+        "titleEn": "KUAF Scientific Journal",
+        "description": "Maxsus OJS mavzusi, jurnal arxivi, so‘nggi tadqiqotlar, maqola sahifalari, tahrir hay’ati va animatsiyali kartalar.",
+        "descriptionEn": "A custom OJS theme with journal archives, recent research, article pages, an editorial board and animated cards.",
+        "stack": "OJS 3.5 · PKP · Smarty · CSS · JavaScript",
+        "stackEn": "OJS 3.5 · PKP · Smarty · CSS · JavaScript",
+        "featured": true,
+        "featuredTitle": "Scientific Journal",
+        "featuredOrder": 5
+      },
+      {
+        "id": "publications-2",
+        "group": "publications",
+        "title": "Medical & Health Sciences Journal",
+        "titleEn": "Medical & Health Sciences Journal",
+        "description": "Maqolalar va sonlar, nashr etikasi, tahrir hay’ati hamda taqrizchilar interfeysi. Maqsadli LCP 1.2 soniyadan kam.",
+        "descriptionEn": "Article and issue pages, publication ethics, editorial board and reviewer interfaces. Target LCP is under 1.2 seconds.",
+        "stack": "OJS 3.4/3.5 · Smarty · Vanilla JS · IntersectionObserver",
+        "stackEn": "OJS 3.4/3.5 · Smarty · Vanilla JS · IntersectionObserver",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      },
+      {
+        "id": "publications-3",
+        "group": "publications",
+        "title": "Personal Developer Portfolio",
+        "titleEn": "Personal Developer Portfolio",
+        "description": "Interaktiv hikoya, yutuqlar xronologiyasi va animatsiyali loyiha vitrinasini jamlagan shaxsiy portfolio. Ishlab chiqilmoqda.",
+        "descriptionEn": "An interactive developer portfolio with an achievements timeline and animated project showcase. In development.",
+        "stack": "Laravel · React · TypeScript · Inertia.js",
+        "stackEn": "Laravel · React · TypeScript · Inertia.js",
+        "featured": false,
+        "featuredTitle": "",
+        "featuredOrder": 0
+      }
+    ]
+  },
+  "gallery": {
+    "label": "Galereya",
+    "fields": {
+      "src": {
+        "label": "Rasm manzili",
+        "type": "image",
+        "required": true
+      },
+      "alt": {
+        "label": "Rasm tavsifi",
+        "type": "text",
+        "required": true
+      },
+      "altEn": {
+        "label": "Rasm tavsifi (English)",
+        "type": "text",
+        "required": false
+      },
+      "source": {
+        "label": "Rasm manbasi (ixtiyoriy)",
+        "type": "url",
+        "required": false
+      },
+      "sourceTitle": {
+        "label": "Manba nomi (ixtiyoriy)",
+        "type": "text",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "src": "/media/jack/grantform.png",
+        "alt": "GrantForm universitet grant boshqaruvi interfeysi",
+        "altEn": "GrantForm university scholarship management interface"
+      },
+      {
+        "id": "2",
+        "src": "/media/jack/ai-legal-assistant.png",
+        "alt": "AI Legal Assistant interfeysi",
+        "altEn": "AI Legal Assistant interface"
+      },
+      {
+        "id": "3",
+        "src": "/media/jack/scholarship-dashboard.png",
+        "alt": "ScholarX grantlar boshqaruv paneli",
+        "altEn": "ScholarX scholarship management dashboard"
+      },
+      {
+        "id": "4",
+        "src": "/media/jack/family-tree.png",
+        "alt": "Interaktiv oilaviy shajara interfeysi",
+        "altEn": "Interactive family tree interface"
+      },
+      {
+        "id": "5",
+        "src": "/media/jack/academic-management.png",
+        "alt": "Akademik boshqaruv paneli",
+        "altEn": "Academic management dashboard"
+      },
+      {
+        "id": "6",
+        "src": "/media/jack/medical-journal.png",
+        "alt": "Tibbiyot ilmiy jurnalining bosh sahifasi",
+        "altEn": "Medical journal home page"
+      },
+      {
+        "id": "7",
+        "src": "/media/jack/data-pipeline.png",
+        "alt": "SkyData Pro ma’lumotlar paneli",
+        "altEn": "SkyData Pro data dashboard"
+      },
+      {
+        "id": "umt-2026-group",
+        "src": "/media/jack/umt-2026-group.webp",
+        "alt": "Trans-Eurasia Scholars @ UMT 2026 dasturining guruh surati",
+        "altEn": "Trans-Eurasia Scholars @ UMT 2026 group photo",
+        "source": "https://fskm.umt.edu.my/?p=47344",
+        "sourceTitle": "UMT · Trans-Eurasia Scholars 2026"
+      },
+      {
+        "id": "umt-2026-ai-workshop",
+        "src": "/media/jack/umt-2026-ai-workshop.jpg",
+        "alt": "UMTda prompt engineering bo‘yicha AI mashg‘uloti",
+        "altEn": "AI prompt engineering workshop at UMT",
+        "source": "https://fskm.umt.edu.my/?p=47344",
+        "sourceTitle": "UMT · Trans-Eurasia Scholars 2026"
+      },
+      {
+        "id": "umt-2026-aquaponics",
+        "src": "/media/jack/umt-2026-aquaponics.jpg",
+        "alt": "UMT dasturi ishtirokchilarining akvaponika markaziga tashrifi",
+        "altEn": "UMT program participants visiting the aquaponics center",
+        "source": "https://fskm.umt.edu.my/?p=47344",
+        "sourceTitle": "UMT · Trans-Eurasia Scholars 2026"
+      },
+      {
+        "id": "umt-2026-cultural-exchange",
+        "src": "/media/jack/umt-2026-cultural-exchange.jpg",
+        "alt": "UMT 2026 dasturidagi madaniy almashinuv mashg‘uloti",
+        "altEn": "Cultural exchange session during the UMT 2026 program",
+        "source": "https://fskm.umt.edu.my/?p=47344",
+        "sourceTitle": "UMT · Trans-Eurasia Scholars 2026"
+      }
+    ]
+  },
+  "logos": {
+    "label": "Hero logotiplari",
+    "fields": {
+      "src": {
+        "label": "Rasm manzili",
+        "type": "image",
+        "required": true
+      },
+      "glow": {
+        "label": "Yorug‘lik rangi",
+        "type": "color",
+        "required": true
+      },
+      "x": {
+        "label": "Gorizontal joylashuv (%)",
+        "type": "position",
+        "required": true
+      },
+      "y": {
+        "label": "Vertikal joylashuv (%)",
+        "type": "position",
+        "required": true
+      },
+      "angle": {
+        "label": "Burilish (°)",
+        "type": "angle",
+        "required": true
+      }
+    },
+    "rows": [
+      {
+        "id": "php",
+        "src": "/media/jack/tech/php.svg",
+        "glow": "#777bb3",
+        "x": 15,
+        "y": 24,
+        "angle": -18
+      },
+      {
+        "id": "laravel",
+        "src": "/media/jack/tech/laravel.svg",
+        "glow": "#ff2d20",
+        "x": 27,
+        "y": 65,
+        "angle": 15
+      },
+      {
+        "id": "tailwindcss",
+        "src": "/media/jack/tech/tailwindcss.svg",
+        "glow": "#06b6d4",
+        "x": 35,
+        "y": 16,
+        "angle": -14
+      },
+      {
+        "id": "pytorch",
+        "src": "/media/jack/tech/pytorch.svg",
+        "glow": "#ee4c2c",
+        "x": 84,
+        "y": 17,
+        "angle": 19
+      },
+      {
+        "id": "python",
+        "src": "/media/jack/tech/python.svg",
+        "glow": "#ffd343",
+        "x": 87,
+        "y": 52,
+        "angle": -17
+      },
+      {
+        "id": "vuejs",
+        "src": "/media/jack/tech/vuejs.svg",
+        "glow": "#42b883",
+        "x": 68,
+        "y": 79,
+        "angle": 23
+      },
+      {
+        "id": "qdrant",
+        "src": "/media/jack/tech/qdrant.svg",
+        "glow": "#dc244c",
+        "x": 10,
+        "y": 81,
+        "angle": -23
+      }
+    ]
+  },
+  "decorations": {
+    "label": "Men haqimda bezaklari",
+    "fields": {
+      "src": {
+        "label": "Rasm manzili",
+        "type": "image",
+        "required": true
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "src": "/media/jack/moon.png"
+      },
+      {
+        "id": "2",
+        "src": "/media/jack/sculpture.png"
+      },
+      {
+        "id": "3",
+        "src": "/media/jack/lego.png"
+      },
+      {
+        "id": "4",
+        "src": "/media/jack/group.png"
+      }
+    ]
+  },
+  "skills": {
+    "label": "Ko‘nikmalar",
+    "fields": {
+      "title": {
+        "label": "Yo‘nalish",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Yo‘nalish (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Texnologiyalar (· bilan ajrating)",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Texnologiyalar (· bilan ajrating) (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Backend",
+        "titleEn": "Backend",
+        "description": "PHP · Laravel 10/11/12 · Python · REST API · Eloquent ORM · MVC · Laravel Reverb · Queues & Jobs · Middleware · Authentication · Authorization · Spatie Permission · Breeze · Jetstream · Fortify · WebSockets · Rate Limiting · Async Programming",
+        "descriptionEn": "PHP · Laravel 10/11/12 · Python · REST API · Eloquent ORM · MVC · Laravel Reverb · Queues & Jobs · Middleware · Authentication · Authorization · Spatie Permission · Breeze · Jetstream · Fortify · WebSockets · Rate Limiting · Async Programming"
+      },
+      {
+        "id": "2",
+        "title": "Frontend",
+        "titleEn": "Frontend",
+        "description": "HTML5 · CSS3 · JavaScript · Vue.js · Inertia.js · Blade · Tailwind CSS · Bootstrap 5 · jQuery · AJAX · Axios · shadcn-vue · Chart.js · ApexCharts · AOS · Swiper · Responsive Design · IntersectionObserver · CSS Animations",
+        "descriptionEn": "HTML5 · CSS3 · JavaScript · Vue.js · Inertia.js · Blade · Tailwind CSS · Bootstrap 5 · jQuery · AJAX · Axios · shadcn-vue · Chart.js · ApexCharts · AOS · Swiper · Responsive Design · IntersectionObserver · CSS Animations"
+      },
+      {
+        "id": "3",
+        "title": "Ma’lumotlar bazalari",
+        "titleEn": "Databases",
+        "description": "MySQL · PostgreSQL · MariaDB · SQL · Relationships · Migrations · Seeders · Rekursiv so‘rovlar · Database Design · JSON",
+        "descriptionEn": "MySQL · PostgreSQL · MariaDB · SQL · Relationships · Migrations · Seeders · Recursive queries · Database Design · JSON"
+      },
+      {
+        "id": "4",
+        "title": "DevOps va vositalar",
+        "titleEn": "DevOps and tools",
+        "description": "Git · GitHub · Docker · Docker Compose · Linux · Ubuntu · Fedora · Pop!_OS · Bash · Composer · npm · Vite · Postman · VS Code · Cursor · Codex · PyInstaller",
+        "descriptionEn": "Git · GitHub · Docker · Docker Compose · Linux · Ubuntu · Fedora · Pop!_OS · Bash · Composer · npm · Vite · Postman · VS Code · Cursor · Codex · PyInstaller"
+      },
+      {
+        "id": "5",
+        "title": "AI · Amaliy tajriba va o‘rganish",
+        "titleEn": "AI · Practice and learning",
+        "description": "Python · LLM · Ollama · Llama 3.2 · Qwen · RAG · Prompt Engineering · Embeddings · Vector Search · Semantic Search · Dataset Preparation · Text Processing · AI Agents · Document Retrieval · Local AI Deployment",
+        "descriptionEn": "Python · LLM · Ollama · Llama 3.2 · Qwen · RAG · Prompt Engineering · Embeddings · Vector Search · Semantic Search · Dataset Preparation · Text Processing · AI Agents · Document Retrieval · Local AI Deployment"
+      },
+      {
+        "id": "6",
+        "title": "Tadqiqot va yangi texnologiyalar",
+        "titleEn": "Research and emerging technologies",
+        "description": "Go · Rust · FastAPI · PyTorch · Machine Learning · Deep Learning · LangGraph · Qdrant · pgvector · Fine-tuning · React · Flutter · Robotics · Arduino · Unity 3D · Virtual Reality",
+        "descriptionEn": "Go · Rust · FastAPI · PyTorch · Machine Learning · Deep Learning · LangGraph · Qdrant · pgvector · Fine-tuning · React · Flutter · Robotics · Arduino · Unity 3D · Virtual Reality"
+      }
+    ]
+  },
+  "achievements": {
+    "label": "Yutuqlar",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "TECH4REGION AI Hackathon · 1-o‘rin",
+        "titleEn": "TECH4REGION AI Hackathon · 1st place",
+        "description": "29-noyabr 2025 · Besh kishilik jamoaviy g‘alaba.",
+        "descriptionEn": "November 29, 2025 · Won with a five-person team."
+      },
+      {
+        "id": "2",
+        "title": "Trans Eurasia Scholar @ UMT",
+        "titleEn": "Trans Eurasia Scholar @ UMT",
+        "description": "Iyun 2026 · Malayziyadagi xalqaro akademik dastur.",
+        "descriptionEn": "June 2026 · International academic program in Malaysia."
+      },
+      {
+        "id": "3",
+        "title": "4.45 GPA",
+        "titleEn": "4.45 GPA",
+        "description": "2025 · Computer Engineering bo‘yicha qayd etilgan akademik natija.",
+        "descriptionEn": "2025 · Recorded academic result in Computer Engineering."
+      },
+      {
+        "id": "4",
+        "title": "4.67 GPA",
+        "titleEn": "4.67 GPA",
+        "description": "2026 · Computer Engineering bo‘yicha akademik natija.",
+        "descriptionEn": "2026 · Academic result in Computer Engineering."
+      },
+      {
+        "id": "5",
+        "title": "Universitetni raqamlashtirish",
+        "titleEn": "University digitization",
+        "description": "Grant platformasi, talabalar boshqaruvi, rasmiy sayt va ilmiy jurnal.",
+        "descriptionEn": "Scholarship platform, student management, official website and scientific journal."
+      },
+      {
+        "id": "6",
+        "title": "Gentree",
+        "titleEn": "Gentree",
+        "description": "Rektor topshirig‘i asosida ishlab chiqilgan shajara tizimi. Qayd etilgan baho 8.5/10.",
+        "descriptionEn": "Genealogy system developed at the rector’s request. Recorded score of 8.5/10."
+      },
+      {
+        "id": "7",
+        "title": "SoftGroup Development",
+        "titleEn": "SoftGroup Development",
+        "description": "Dasturiy mahsulotlar, biznes avtomatizatsiyasi va AI yechimlariga yo‘naltirilgan texnologiya tashabbusi.",
+        "descriptionEn": "A technology initiative focused on software, business automation and AI solutions."
+      },
+      {
+        "id": "8",
+        "title": "Andersen · PHP Developer intervyusi",
+        "titleEn": "Andersen · PHP Developer interview",
+        "description": "20-yanvar 2026 · Xalqaro IT kompaniyasi bilan professional suhbat.",
+        "descriptionEn": "January 20, 2026 · Interview with an international IT company."
+      }
+    ]
+  },
+  "statistics": {
+    "label": "Raqamlardagi natijalar",
+    "fields": {
+      "value": {
+        "label": "Qiymat",
+        "type": "text",
+        "required": true
+      },
+      "label": {
+        "label": "Izoh",
+        "type": "text",
+        "required": true
+      },
+      "labelEn": {
+        "label": "Izoh (English)",
+        "type": "text",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "value": "1",
+        "label": "AI hackathonda birinchi o‘rin",
+        "labelEn": "First place at an AI hackathon"
+      },
+      {
+        "id": "2",
+        "value": "4.45",
+        "label": "2025-yildagi GPA",
+        "labelEn": "2025 GPA"
+      },
+      {
+        "id": "3",
+        "value": "4.67",
+        "label": "2026-yildagi GPA",
+        "labelEn": "2026 GPA"
+      },
+      {
+        "id": "4",
+        "value": "20+",
+        "label": "Loyihalar, prototiplar va konsepsiyalar",
+        "labelEn": "Projects, prototypes and concepts"
+      },
+      {
+        "id": "5",
+        "value": "1",
+        "label": "Xalqaro akademik dastur",
+        "labelEn": "International academic program"
+      },
+      {
+        "id": "6",
+        "value": "6",
+        "label": "2025-yil noyabrda qayd etilgan GitHub loyihalari",
+        "labelEn": "GitHub projects recorded in November 2025"
+      },
+      {
+        "id": "7",
+        "value": "5",
+        "label": "Hackathon jamoasi a’zolari",
+        "labelEn": "Hackathon team members"
+      },
+      {
+        "id": "8",
+        "value": "≈2 s",
+        "label": "Sinovda 100 ta postni yig‘ish",
+        "labelEn": "Time to collect 100 posts in a test"
+      },
+      {
+        "id": "9",
+        "value": "1",
+        "label": "AI startap prototipi — HuquqAI",
+        "labelEn": "AI startup prototype — HuquqAI"
+      }
+    ]
+  },
+  "timeline": {
+    "label": "Kasbiy yo‘l",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "2023–2024 · Dasturlash asoslari",
+        "titleEn": "2023–2024 · Programming fundamentals",
+        "description": "PHP, Laravel, SQL va dastlabki amaliy ishlar. Boshlanish sanasi taxminiy.",
+        "descriptionEn": "PHP, Laravel, SQL and early hands-on projects. The start date is approximate."
+      },
+      {
+        "id": "2",
+        "title": "Aprel 2025 · Laravel backend",
+        "titleEn": "April 2025 · Laravel backend",
+        "description": "Kamalak Investment Fund, gilam yuvish xizmati, e-commerce va talabalar portali.",
+        "descriptionEn": "Kamalak Investment Fund, carpet cleaning service, e-commerce and student portal."
+      },
+      {
+        "id": "3",
+        "title": "Avgust 2025 · Universitetni raqamlashtirish",
+        "titleEn": "August 2025 · University digitization",
+        "description": "Laravel API, Vue integratsiyasi, rollar va ma’lumotlar bazasi aloqalari.",
+        "descriptionEn": "Laravel APIs, Vue integration, roles and database relationships."
+      },
+      {
+        "id": "4",
+        "title": "Sentabr 2025 · Akademik natija",
+        "titleEn": "September 2025 · Academic result",
+        "description": "4.45 GPA.",
+        "descriptionEn": "4.45 GPA."
+      },
+      {
+        "id": "5",
+        "title": "Noyabr 2025 · Hackathon",
+        "titleEn": "November 2025 · Hackathon",
+        "description": "TECH4REGION AI Hackathon jamoaviy birinchi o‘rni.",
+        "descriptionEn": "First place with the team at TECH4REGION AI Hackathon."
+      },
+      {
+        "id": "6",
+        "title": "Dekabr 2025 – mart 2026 · Dasturiy tizimlar",
+        "titleEn": "December 2025 – March 2026 · Software systems",
+        "description": "Gentree, talabalar sardorlari paneli va President.uz Scraper.",
+        "descriptionEn": "Gentree, student leaders dashboard and President.uz Scraper."
+      },
+      {
+        "id": "7",
+        "title": "Yanvar 2026 · Xalqaro intervyu",
+        "titleEn": "January 2026 · International interview",
+        "description": "Andersen PHP Developer intervyusi.",
+        "descriptionEn": "Andersen PHP Developer interview."
+      },
+      {
+        "id": "8",
+        "title": "Mart–may 2026 · Full-stack arxitektura",
+        "titleEn": "March–May 2026 · Full-stack architecture",
+        "description": "GrantForm, Laravel, Vue, Inertia, PostgreSQL va Docker.",
+        "descriptionEn": "GrantForm, Laravel, Vue, Inertia, PostgreSQL and Docker."
+      },
+      {
+        "id": "9",
+        "title": "May 2026 · AI startap prototipi",
+        "titleEn": "May 2026 · AI startup prototype",
+        "description": "HuquqAI, huquqiy datasetlar, RAG va mahalliy til modellari.",
+        "descriptionEn": "HuquqAI, legal datasets, RAG and local language models."
+      },
+      {
+        "id": "10",
+        "title": "Iyun 2026 · Malayziya",
+        "titleEn": "June 2026 · Malaysia",
+        "description": "Universiti Malaysia Terengganu xalqaro akademik dasturi.",
+        "descriptionEn": "International academic program at Universiti Malaysia Terengganu."
+      },
+      {
+        "id": "11",
+        "title": "Avgust–sentabr 2026 · AI Engineering",
+        "titleEn": "August–September 2026 · AI engineering",
+        "description": "Python, Linux va Machine Learning bo‘yicha chuqurlashish.",
+        "descriptionEn": "Further study of Python, Linux and machine learning."
+      },
+      {
+        "id": "12",
+        "title": "Noyabr 2026 · SoftGroup Development",
+        "titleEn": "November 2026 · SoftGroup Development",
+        "description": "IT brendi, OJS ilmiy platformalari va maxsus frontend arxitekturalari.",
+        "descriptionEn": "Technology brand, OJS academic platforms and custom frontend architectures."
+      },
+      {
+        "id": "13",
+        "title": "Dekabr 2026 · Yangi tajribalar",
+        "titleEn": "December 2026 · New experiments",
+        "description": "Laravel va Rust, Flutter, AI Engineering rejasi va portfolio.",
+        "descriptionEn": "Laravel and Rust, Flutter, AI engineering roadmap and portfolio."
+      },
+      {
+        "id": "14",
+        "title": "2026 · Akademik natija",
+        "titleEn": "2026 · Academic result",
+        "description": "4.67 GPA.",
+        "descriptionEn": "4.67 GPA."
+      }
+    ]
+  },
+  "experiments": {
+    "label": "Muhandislik laboratoriyasi",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Real-Time Chat System",
+        "titleEn": "Real-Time Chat System",
+        "description": "WebSockets va broadcasting",
+        "descriptionEn": "WebSockets and broadcasting"
+      },
+      {
+        "id": "2",
+        "title": "IPTV / M3U Platform",
+        "titleEn": "IPTV / M3U Platform",
+        "description": "Multimedia tizimlari",
+        "descriptionEn": "Multimedia systems"
+      },
+      {
+        "id": "3",
+        "title": "CS2 Skin Marketplace",
+        "titleEn": "CS2 Skin Marketplace",
+        "description": "Raqamli savdo platformasi",
+        "descriptionEn": "Digital marketplace"
+      },
+      {
+        "id": "4",
+        "title": "Translation Application",
+        "titleEn": "Translation Application",
+        "description": "Til texnologiyalari",
+        "descriptionEn": "Language technology"
+      },
+      {
+        "id": "5",
+        "title": "Real-Time Voice System",
+        "titleEn": "Real-Time Voice System",
+        "description": "Audio muloqot",
+        "descriptionEn": "Voice communication"
+      },
+      {
+        "id": "6",
+        "title": "Local LLM Experiments",
+        "titleEn": "Local LLM Experiments",
+        "description": "Ollama, Llama va Qwen",
+        "descriptionEn": "Ollama, Llama and Qwen"
+      },
+      {
+        "id": "7",
+        "title": "Laravel + Rust Experiments",
+        "titleEn": "Laravel + Rust Experiments",
+        "description": "Backend unumdorligi",
+        "descriptionEn": "Backend performance"
+      },
+      {
+        "id": "8",
+        "title": "Flutter Development",
+        "titleEn": "Flutter Development",
+        "description": "Ko‘p platformali ilovalar",
+        "descriptionEn": "Cross-platform applications"
+      },
+      {
+        "id": "9",
+        "title": "Arduino Projects",
+        "titleEn": "Arduino Projects",
+        "description": "Embedded tizimlar",
+        "descriptionEn": "Embedded systems"
+      },
+      {
+        "id": "10",
+        "title": "Unity 3D / VR",
+        "titleEn": "Unity 3D / VR",
+        "description": "Immersiv texnologiyalar",
+        "descriptionEn": "Immersive technologies"
+      },
+      {
+        "id": "11",
+        "title": "Operating System Research",
+        "titleEn": "Operating System Research",
+        "description": "Tizim muhandisligi",
+        "descriptionEn": "Systems engineering"
+      },
+      {
+        "id": "12",
+        "title": "Linux Workflow Automation",
+        "titleEn": "Linux Workflow Automation",
+        "description": "Shell skriptlari va Wayland",
+        "descriptionEn": "Shell scripting and Wayland"
+      }
+    ]
+  },
+  "softSkills": {
+    "label": "Ish uslubi",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Muammolarni yechish",
+        "titleEn": "Problem-solving",
+        "description": "Amaliy dasturiy tizimlar",
+        "descriptionEn": "Practical software systems"
+      },
+      {
+        "id": "2",
+        "title": "Jamoaviy ish",
+        "titleEn": "Teamwork",
+        "description": "Hackathon",
+        "descriptionEn": "Hackathon"
+      },
+      {
+        "id": "3",
+        "title": "Tahliliy fikrlash",
+        "titleEn": "Analytical thinking",
+        "description": "Grant ballari va shajara algoritmlari",
+        "descriptionEn": "Scholarship scoring and genealogy algorithms"
+      },
+      {
+        "id": "4",
+        "title": "Tadqiqot",
+        "titleEn": "Research",
+        "description": "AI, RAG va mahalliy til modellari",
+        "descriptionEn": "AI, RAG and local language models"
+      },
+      {
+        "id": "5",
+        "title": "Tizim dizayni",
+        "titleEn": "System design",
+        "description": "Universitet boshqaruv platformalari",
+        "descriptionEn": "University management platforms"
+      },
+      {
+        "id": "6",
+        "title": "Ijodiy fikrlash",
+        "titleEn": "Creative thinking",
+        "description": "Interaktiv interfeyslar va animatsiyalar",
+        "descriptionEn": "Interactive interfaces and animation"
+      },
+      {
+        "id": "7",
+        "title": "Moslashuvchanlik",
+        "titleEn": "Adaptability",
+        "description": "Yangi freymvorklar va operatsion tizimlar",
+        "descriptionEn": "New frameworks and operating systems"
+      },
+      {
+        "id": "8",
+        "title": "Tadbirkorlik",
+        "titleEn": "Entrepreneurship",
+        "description": "SoftGroup Development va HuquqAI",
+        "descriptionEn": "SoftGroup Development and HuquqAI"
+      },
+      {
+        "id": "9",
+        "title": "Madaniyatlararo muloqot",
+        "titleEn": "Cross-cultural communication",
+        "description": "Malayziyadagi xalqaro dastur",
+        "descriptionEn": "International program in Malaysia"
+      },
+      {
+        "id": "10",
+        "title": "Mustaqil o‘rganish",
+        "titleEn": "Independent learning",
+        "description": "Davomiy texnik rivojlanish",
+        "descriptionEn": "Ongoing technical development"
+      }
+    ]
+  },
+  "services": {
+    "label": "SoftGroup xizmatlari",
+    "fields": {
+      "title": {
+        "label": "Xizmat",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Xizmat (English)",
+        "type": "text",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Buyurtma asosida dasturiy ta’minot",
+        "titleEn": "Custom software development"
+      },
+      {
+        "id": "2",
+        "title": "Full-stack veb-ilovalar",
+        "titleEn": "Full-stack web applications"
+      },
+      {
+        "id": "3",
+        "title": "Mobil ilovalar",
+        "titleEn": "Mobile applications"
+      },
+      {
+        "id": "4",
+        "title": "Desktop ilovalar",
+        "titleEn": "Desktop applications"
+      },
+      {
+        "id": "5",
+        "title": "CRM va ERP",
+        "titleEn": "CRM and ERP"
+      },
+      {
+        "id": "6",
+        "title": "Biznes jarayonlarini avtomatlashtirish",
+        "titleEn": "Business process automation"
+      },
+      {
+        "id": "7",
+        "title": "Telegram botlar",
+        "titleEn": "Telegram bots"
+      },
+      {
+        "id": "8",
+        "title": "AI ilovalari",
+        "titleEn": "AI applications"
+      },
+      {
+        "id": "9",
+        "title": "Ma’lumotlar bazasi arxitekturasi",
+        "titleEn": "Database architecture"
+      },
+      {
+        "id": "10",
+        "title": "API yaratish va integratsiya",
+        "titleEn": "API development and integration"
+      },
+      {
+        "id": "11",
+        "title": "UI/UX muhandisligi",
+        "titleEn": "UI/UX engineering"
+      },
+      {
+        "id": "12",
+        "title": "Ta’lim va akademik platformalar",
+        "titleEn": "Education and academic platforms"
+      }
+    ]
+  },
+  "research": {
+    "label": "AI tadqiqotlari",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "HuquqAI · Huquqiy yordamchi",
+        "titleEn": "HuquqAI · Legal assistant",
+        "description": "Mahalliy til modeli, RAG, embedding va O‘zbekiston qonunchiligi bo‘yicha hujjat qidiruvini birlashtiruvchi prototip.",
+        "descriptionEn": "A prototype combining a local language model, RAG, embeddings and document search for Uzbekistan’s legislation."
+      },
+      {
+        "id": "2",
+        "title": "Hozir o‘rganyapman",
+        "titleEn": "Currently learning",
+        "description": "Machine Learning, ma’lumotlar to‘plamini tayyorlash, vektor qidiruvi va mahalliy AI agentlarini joylashtirish.",
+        "descriptionEn": "Machine learning, dataset preparation, vector search and deployment of local AI agents."
+      }
+    ]
+  },
+  "education": {
+    "label": "Ta’lim",
+    "fields": {
+      "title": {
+        "label": "Sarlavha",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Sarlavha (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Qo‘qon universiteti, Andijon filiali",
+        "titleEn": "Kokand University, Andijan branch",
+        "description": "Computer Engineering · Dasturiy ta’minot muhandisligi · GPA 4.45 (2025) va 4.67 (2026).",
+        "descriptionEn": "Computer Engineering · Software engineering · GPA 4.45 (2025) and 4.67 (2026)."
+      }
+    ]
+  },
+  "international": {
+    "label": "Xalqaro tajriba",
+    "fields": {
+      "title": {
+        "label": "Dastur",
+        "type": "text",
+        "required": true
+      },
+      "titleEn": {
+        "label": "Dastur (English)",
+        "type": "text",
+        "required": false
+      },
+      "subtitle": {
+        "label": "Joy va vaqt",
+        "type": "text",
+        "required": true
+      },
+      "subtitleEn": {
+        "label": "Joy va vaqt (English)",
+        "type": "text",
+        "required": false
+      },
+      "description": {
+        "label": "Tavsif",
+        "type": "textarea",
+        "required": true
+      },
+      "descriptionEn": {
+        "label": "Tavsif (English)",
+        "type": "textarea",
+        "required": false
+      }
+    },
+    "rows": [
+      {
+        "id": "1",
+        "title": "Trans Eurasia Scholar @ UMT",
+        "titleEn": "Trans Eurasia Scholar @ UMT",
+        "subtitle": "Universiti Malaysia Terengganu · Terengganu, Malaysia · Iyun 2026",
+        "subtitleEn": "Universiti Malaysia Terengganu · Terengganu, Malaysia · June 2026",
+        "description": "Student Research Day, akademik taqdimotlar, darsdagi muhokamalar va jamoaviy mashg‘ulotlarda qatnashdim. Dastur xalqaro hamkorlik, yangi akademik aloqalar va madaniy almashinuv uchun imkon berdi.",
+        "descriptionEn": "I took part in Student Research Day, academic presentations, classroom discussions and group activities. The program offered opportunities for international collaboration, networking and cultural exchange."
+      }
+    ]
+  }
+}
