@@ -109,12 +109,51 @@ function FadeIn({
 function ContactButton() {
     const t = usePortfolioTranslation();
     return (
-        <a
-            href="#contact"
-            className="jack-contact inline-block rounded-full px-5 py-3 text-xs font-medium tracking-widest whitespace-nowrap text-white uppercase sm:px-10 sm:py-3.5 sm:text-sm md:px-12 md:py-4 md:text-base"
-        >
-            {t("Bog‘lanish")}
-        </a>
+        <p className="max-w-[180px] text-[clamp(0.75rem,1.4vw,1.5rem)] leading-snug font-light tracking-wide uppercase sm:max-w-[240px] md:max-w-[300px]">
+                       <a
+    href="https://softgroup.uz/"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="
+        group relative inline-flex items-center gap-2.5
+        overflow-hidden rounded-full
+        border border-emerald-400/20
+        bg-emerald-400/[0.06]
+        px-4 py-2
+        text-sm font-medium text-[#D7E2EA]
+        transition-all duration-500
+        hover:-translate-y-0.5
+        hover:border-emerald-400/50
+        hover:bg-emerald-400/10
+        hover:shadow-[0_0_24px_rgba(52,211,153,0.15)]
+    "
+>
+ 
+
+    <span className="transition-colors duration-300 group-hover:text-emerald-300">
+        {t("Softgroup.uz asoschisi")}
+    </span>
+
+    <svg
+        width="15"
+        height="15"
+        viewBox="0 0 24 24"
+        fill="none"
+        stroke="currentColor"
+        strokeWidth="1.8"
+        strokeLinecap="round"
+        strokeLinejoin="round"
+        className="
+            text-emerald-400
+            transition-transform duration-300
+            group-hover:-translate-y-0.5
+            group-hover:translate-x-0.5
+        "
+    >
+        <path d="M7 17 17 7M7 7h10v10" />
+    </svg>
+</a>
+                    </p>
     );
 }
 
@@ -252,9 +291,12 @@ function HeroSection({
                 <FadeIn delay={0.35} y={20}>
                     <p className="max-w-[180px] text-[clamp(0.75rem,1.4vw,1.5rem)] leading-snug font-light tracking-wide uppercase sm:max-w-[240px] md:max-w-[300px]">
                         {t(
-                            "Muhammadyusuf Azimjonov · Full-stack dasturchi va AI muhandisligi tadqiqotchisi",
+                            "Muhammadyusuf Azimjonov · Full-stack dasturchi va AI muhandisligi ",
                         )}
+                       
                     </p>
+                    
+                   
                 </FadeIn>
                 <FadeIn delay={0.5} y={20}>
                     <ContactButton />
